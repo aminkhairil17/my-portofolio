@@ -1,5 +1,5 @@
-name = "my-next-app-e40"
-compatibility_date = "2024-10-01"
+name = "aminkhairil"
+compatibility_date = "2025-10-24"
 compatibility_flags = [ "nodejs_compat" ]
 
 [build]
